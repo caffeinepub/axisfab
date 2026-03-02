@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-display-the-email-address-axisfab857-gmail-com-prominently-in-the-website-s-footer-and-contact-section-in-the-footer-show-it-alongside-a-mail-icon-with-a-clickable-mailto-link-in-the-contact-section-display-it-as-a-direct-contact-option-above-or-alongside-the-inquiry-form-consistent-with-how-the-phone-number-8431198645-is-currently-presented",
+      "featureTitle": "Display the email address axisfab857@gmail.com prominently in the website's footer and contact section. In the footer, show it alongside a mail icon with a clickable 'mailto:' link. In the contact section, display it as a direct contact option above or alongside the inquiry form, consistent with how the phone number 8431198645 is currently presented.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

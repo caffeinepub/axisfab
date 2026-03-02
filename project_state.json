@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 9,
+  "summary": "Business website for AXISFAB, an engineering solutions company specializing in mechanical design, fabrication, and machining services. The site will showcase their services including Mechanical Design Solutions, 2D & 3D CAD Modeling, Machine Component Design, Fabrication Work (Structural & Industrial), Precision Machining Services, and Job Work Orders & Vendor Support.",
+  "architectural_notes": [
+    "Business website for an engineering company — static or CMS-based site is appropriate"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-with-a-bold-hero-section-featuring-the-axisfab-company-name-tagline-complete-engineering-solutions-in-mechanical-design-fabrication-machining-and-a-prominent-call-to-action-button-linking-to-the-services-section",
+      "title": "Create a homepage with a bold hero section featuring the AXISFAB company name, tagline ('Complete Engineering Solutions in Mechanical Design, Fabrication & Machining'), and a prominent call-to-action button linking to the Services section.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-on-the-homepage-listing-all-six-specializations-mechanical-design-solutions-2d-3d-cad-modeling-machine-component-design-fabrication-work-structural-industrial-precision-machining-services-and-job-work-orders-vendor-support-each-service-should-have-an-icon-title-and-brief-description",
+      "title": "Create a Services section on the homepage listing all six specializations: Mechanical Design Solutions, 2D & 3D CAD Modeling, Machine Component Design, Fabrication Work (Structural & Industrial), Precision Machining Services, and Job Work Orders & Vendor Support. Each service should have an icon, title, and brief description.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-inquiry-page-or-section-where-visitors-can-submit-job-work-order-inquiries-and-vendor-support-requests-include-fields-for-name-company-name-email-phone-service-type-dropdown-with-the-6-services-and-message-submitting-the-form-stores-the-inquiry-in-the-backend",
+      "title": "Create a Contact / Inquiry page (or section) where visitors can submit job work order inquiries and vendor support requests. Include fields for: Name, Company Name, Email, Phone, Service Type (dropdown with the 6 services), and Message. Submitting the form stores the inquiry in the backend.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-industrial-precision-engineering-visual-theme-across-the-entire-site-dark-steel-toned-or-slate-backgrounds-with-bold-metallic-accent-colors-e-g-amber-orange-or-cool-silver-strong-sans-serif-typography-and-clean-grid-based-layouts-that-convey-precision-and-professionalism-include-a-sticky-top-navigation-bar-with-the-axisfab-logo-name-and-links-to-home-services-and-contact",
+      "title": "Apply a cohesive industrial/precision engineering visual theme across the entire site: dark steel-toned or slate backgrounds with bold metallic accent colors (e.g., amber/orange or cool silver), strong sans-serif typography, and clean grid-based layouts that convey precision and professionalism. Include a sticky top navigation bar with the AXISFAB logo/name and links to Home, Services, and Contact.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-contact-phone-number-8431198645-prominently-in-the-website-s-footer-and-contact-section-in-the-footer-show-it-alongside-a-phone-icon-with-a-clickable-tel-link-in-the-contact-section-display-it-as-a-direct-contact-option-above-or-alongside-the-inquiry-form",
+      "title": "Display the contact phone number 8431198645 prominently in the website's footer and contact section. In the footer, show it alongside a phone icon with a clickable 'tel:' link. In the contact section, display it as a direct contact option above or alongside the inquiry form.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-email-address-axisfab857-gmail-com-prominently-in-the-website-s-footer-and-contact-section-in-the-footer-show-it-alongside-a-mail-icon-with-a-clickable-mailto-link-in-the-contact-section-display-it-as-a-direct-contact-option-above-or-alongside-the-inquiry-form-consistent-with-how-the-phone-number-8431198645-is-currently-presented",
+      "title": "Display the email address axisfab857@gmail.com prominently in the website's footer and contact section. In the footer, show it alongside a mail icon with a clickable 'mailto:' link. In the contact section, display it as a direct contact option above or alongside the inquiry form, consistent with how the phone number 8431198645 is currently presented.",
+      "reqIds": [
+        "REQ-7",
+        "REQ-8"
+      ],
+      "version": 2
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Homepage with company overview and hero section for AXISFAB",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Services section listing all 6 specializations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Contact/inquiry page for job work orders and vendor support",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create a backend Motoko actor that stores contact/inquiry submissions. Each submission should capture: name, companyName, email, phone, serviceType, message, and a timestamp. Expose functions to add a new inquiry and list all inquiries.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add contact phone number 8431198645 to the website (footer, contact section, or header)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add email address axisfab857@gmail.com to the website (footer, contact section, or header)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "AXISFAB",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add email address to footer and contact section",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Display email address axisfab857@gmail.com in footer and contact section with mailto link, styled consistently with existing phone number presentation",
+      "acceptanceCriteria": [
+        "The email address axisfab857@gmail.com appears in the footer alongside a mail icon with a working mailto:axisfab857@gmail.com link.",
+        "The email address axisfab857@gmail.com appears in the contact section as a direct contact option, styled and positioned consistently with the phone number 8431198645 display.",
+        "Both the phone number 8431198645 and email axisfab857@gmail.com are visible and clickable in the footer and contact section."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add email address axisfab857@gmail.com to the footer section alongside the existing phone number display. Include a Mail icon from lucide-react and wrap the email in a mailto: link following the same pattern as the existing tel: link for phone number 8431198645. Also add the email address to the contact section as a direct contact option, positioned consistently with how the phone number is currently displayed. Ensure both contact methods (phone and email) are visible and properly styled in both sections."
+        }
+      ]
+    }
+  ]
+}

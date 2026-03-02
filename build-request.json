@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Add email address axisfab857@gmail.com to footer and contact section",
+  "projectName": "AXISFAB",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Display the email address axisfab857@gmail.com prominently in the website's footer and contact section. In the footer, show it alongside a mail icon with a clickable 'mailto:' link. In the contact section, display it as a direct contact option above or alongside the inquiry form, consistent with how the phone number 8431198645 is currently presented.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Email: axisfab857@gmail.com"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The email address axisfab857@gmail.com appears in the footer alongside a mail icon with a working mailto:axisfab857@gmail.com link.",
+        "The email address axisfab857@gmail.com appears in the contact section as a direct contact option, styled and positioned consistently with the phone number 8431198645 display.",
+        "Both the phone number 8431198645 and email axisfab857@gmail.com are visible and clickable in the footer and contact section."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ or frontend/src/components/ui.",
+    "Preserve all existing phone number (8431198645) display and tel: link implementations already in App.tsx."
+  ],
+  "nonGoals": [
+    "Adding email to the navigation bar.",
+    "Backend changes — no schema or data model updates needed.",
+    "Creating a new page or route for contact information."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

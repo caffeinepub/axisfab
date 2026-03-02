@@ -1,0 +1,8 @@
+{
+  "frontend/src/index.css": "Global styles implementing an industrial dark-steel theme with OKLCH color tokens — deep charcoal/slate backgrounds, amber-orange accents, and Barlow Condensed/Barlow typography imported from Google Fonts.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom `steel` and `amber` color palettes, `heading`/`body` font families, sharp border radii, amber glow box shadows, and fade-up animation keyframes for the industrial engineering brand.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration — `useGetAllInquiries` fetches all stored inquiries, and `useAddInquiry` mutation submits new inquiry form data to the backend canister.",
+  "frontend/src/components/Navigation.tsx": "Sticky top navigation bar with AXISFAB logo, smooth-scroll links to Home/Services/Contact sections, a \"Get a Quote\" CTA button, and a responsive mobile hamburger menu.",
+  "frontend/src/components/ContactForm.tsx": "Contact/inquiry form with react-hook-form validation, fields for Name, Company, Email, Phone, Service Type dropdown (all 6 services), and Message — wired to the backend `addInquiry` mutation with success/error feedback states.",
+  "frontend/src/App.tsx": "Main single-page AXISFAB application composing Navigation, Hero, Stats bar, Services grid, Why Choose Us section, Contact section (with phone number 8431198645 and email axisfab857@gmail.com as clickable tel:/mailto: links alongside location), and Footer (which displays both phone 8431198645 and email axisfab857@gmail.com with icons as clickable links in the Contact Us column)."
+}

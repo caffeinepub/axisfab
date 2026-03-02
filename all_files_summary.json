@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Motoko actor defining an `Inquiry` type and two methods: `addInquiry` to store a new inquiry with a timestamp, and `getAllInquiries` to return all stored inquiries as an array.",
+  "feature_evidence.json": "Feature evidence report confirming that the email address axisfab857@gmail.com is displayed with a mailto link in both the footer and contact section of `frontend/src/App.tsx`.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, covering styles, Tailwind config, React Query hooks, and UI components.",
+  "frontend/index.css": "Tailwind base CSS file defining OKLCH-based CSS custom properties for light and dark themes, covering background, foreground, primary, accent, chart, and sidebar color tokens.",
+  "frontend/index.html": "Minimal HTML entry point for the AXISFAB React app, mounting the app into a `#root` div and loading `src/main.tsx` as an ES module.",
+  "frontend/src/App.tsx": "Main single-page application component for AXISFAB, composing the Navigation, Hero, Stats, Services grid, Why Choose Us, Contact (with phone and email links), and Footer sections.",
+  "frontend/src/components/ContactForm.tsx": "React contact form component using react-hook-form with fields for name, company, email, phone, service type, and message, wired to the `useAddInquiry` mutation with success and error feedback.",
+  "frontend/src/components/Navigation.tsx": "Fixed top navigation bar with the AXISFAB logo, smooth-scroll desktop nav links, a 'Get a Quote' CTA button, and a responsive mobile hamburger menu.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and caches an authenticated or anonymous ICP backend actor using React Query, invalidating dependent queries whenever the identity or actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides a React context and hook for Internet Identity authentication on the ICP platform, managing login/logout state, identity persistence, and AuthClient creation with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Defines TanStack Query hooks for fetching all inquiries (`useGetAllInquiries`) and submitting a new inquiry (`useAddInquiry`) via the backend actor.",
+  "frontend/src/index.css": "Global stylesheet that imports Barlow fonts, sets up Tailwind layers, and defines an industrial dark theme using OKLCH CSS custom properties with amber/steel color tokens and utility classes.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app with `QueryClientProvider` and `InternetIdentityProvider` wrappers around the root `App` component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom industrial color palettes (steel, amber), Barlow font families, OKLCH-based semantic color tokens, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Tracks the project state for the AXISFAB business website, recording implemented features, requirements, architectural notes, and versioning metadata for an ICP-hosted engineering company site."
+}
